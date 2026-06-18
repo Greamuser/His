@@ -21,7 +21,7 @@ public class LoginServlet extends HttpServlet {
     }
 
 	protected void doGet(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
-		response.setHeader("Content-Type","text/html;charset=utf-8");
+		response.setContentType("text/html;charset=utf-8");
 		String userName = request.getParameter("userName");
 		String password = request.getParameter("password");
 		LoginService service = new LoginService();

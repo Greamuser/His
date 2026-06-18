@@ -76,6 +76,7 @@ public class HomeMedicalRecordServlet  extends BaseServlet {
 	private void toSave(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException{
 		new HomeMedicalRecordService().addMedicalRecord(request);
 		
-		this.forward("/physician/WritePrescriptionServlet?action=toDo",request,response);
+		String registerId = this.getString("registerId", request);
+		this.redirect(request.getContextPath() + "/physician/WritePrescriptionServlet?action=toDo&registerId=" + registerId, response);
 	}
 }
