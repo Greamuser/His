@@ -1,0 +1,22 @@
+# Maven build output
+target/
+
+# Java compiled files
+*.class
+
+# Logs
+*.log
+logs/
+
+# macOS
+.DS_Store
+
+# IDE files
+.idea/
+*.iml
+
+# VS Code local settings
+.vscode/
+
+# Sensitive local config
+src/main/resources/dbconfig.properties
